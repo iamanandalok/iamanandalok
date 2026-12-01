@@ -52,5 +52,5 @@ Senior Java Backend Engineer · Distributed Systems · APIs · Cloud
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
 <!--updated_at-->
-📅 Updated: 2026-11-30 10:53:08 IST
+📅 Updated: 2026-12-01 18:48:19 IST
 <!--/updated_at-->
